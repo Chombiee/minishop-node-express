@@ -1,0 +1,18 @@
+<h1>{{mayusculas tienda}}</h1>
+<p>{{mensajeBienvenida}}</p>
+
+<div class="productos">
+  {{#each productos}}
+    <div class="card">
+      <img src="{{imagen}}" alt="{{nombre}}">
+      <h3>{{nombre}}</h3>
+      <p>$ {{precio}}</p>
+
+      {{#if disponible}}
+        <span class="stock">En stock</span>
+      {{else}}
+        <span class="agotado">Agotado</span>
+      {{/if}}
+    </div>
+  {{/each}}
+</div>
